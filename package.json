@@ -1,0 +1,21 @@
+{
+  "name": "@venom/toolkit",
+  "version": "0.0.1-local",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./components": {
+      "types": "./components/index.d.ts",
+      "import": "./components/index.js"
+    },
+    "./hooks": {
+      "types": "./hooks/index.d.ts",
+      "import": "./hooks/index.js"
+    },
+    "./scripts/lint": {
+      "types": "./scripts/lint/index.d.ts",
+      "import": "./scripts/lint/index.js"
+    },
+    "./package.json": "./package.json"
+  }
+}
